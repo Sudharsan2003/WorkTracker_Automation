@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-02T15:12:20 IST" name="Default suite" finished-at="2026-12-02T15:12:56 IST" duration-ms="36498">
+    <groups>
+    </groups>
+    <test started-at="2026-12-02T15:12:20 IST" name="Default test" finished-at="2026-12-02T15:12:56 IST" duration-ms="36498">
+      <class name="work.adminflow">
+        <test-method is-config="true" signature="setup()[pri:0, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:20 IST" name="setup" finished-at="2026-12-02T15:12:22 IST" duration-ms="2274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="adlogin()[pri:1, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:22 IST" name="adlogin" finished-at="2026-12-02T15:12:25 IST" duration-ms="2976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adlogin -->
+        <test-method signature="adoverview()[pri:2, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:25 IST" name="adoverview" finished-at="2026-12-02T15:12:25 IST" depends-on-methods="work.adminflow.adlogin" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adoverview -->
+        <test-method signature="ademployee()[pri:3, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:26 IST" name="ademployee" finished-at="2026-12-02T15:12:28 IST" depends-on-methods="work.adminflow.adoverview" duration-ms="2902" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ademployee -->
+        <test-method signature="adattend()[pri:4, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:28 IST" name="adattend" finished-at="2026-12-02T15:12:35 IST" depends-on-methods="work.adminflow.ademployee" duration-ms="6881" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adattend -->
+        <test-method signature="adleave()[pri:5, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:35 IST" name="adleave" finished-at="2026-12-02T15:12:36 IST" depends-on-methods="work.adminflow.adattend" duration-ms="923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adleave -->
+        <test-method signature="adsalary()[pri:6, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:36 IST" name="adsalary" finished-at="2026-12-02T15:12:42 IST" depends-on-methods="work.adminflow.adleave" duration-ms="5383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adsalary -->
+        <test-method signature="adtask()[pri:7, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:42 IST" name="adtask" finished-at="2026-12-02T15:12:48 IST" depends-on-methods="work.adminflow.adsalary" duration-ms="6460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adtask -->
+        <test-method signature="adfeed()[pri:8, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:48 IST" name="adfeed" finished-at="2026-12-02T15:12:53 IST" depends-on-methods="work.adminflow.adtask" duration-ms="5292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adfeed -->
+        <test-method signature="adprofile()[pri:9, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:53 IST" name="adprofile" finished-at="2026-12-02T15:12:56 IST" depends-on-methods="work.adminflow.adfeed" duration-ms="2267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adprofile -->
+        <test-method signature="logout()[pri:10, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:56 IST" name="logout" finished-at="2026-12-02T15:12:56 IST" depends-on-methods="work.adminflow.adprofile" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:work.adminflow@3b69e7d1]" started-at="2026-12-02T15:12:56 IST" name="teardown" finished-at="2026-12-02T15:12:56 IST" duration-ms="537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- work.adminflow -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
